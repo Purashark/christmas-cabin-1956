@@ -1,0 +1,48 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+========================================================================================
+
+Copyright (c) Elm Street 1956 Christmas Cabin Contributors
+
+【重要中文声明 · 禁止商用 / 严禁倒卖】
+本项目（包含源码、3D 场景编排、交互设计、文案模板与自制美术资源）采用
+CC BY-NC-SA 4.0（知识共享 署名-非商业性使用-相同方式共享 4.0 国际）许可协议开源。
+
+✅ 你可以：
+1. 免费下载、Fork / Use this template，用于个人学习、技术研究与非商业用途；
+2. 替换其中的文案、称呼、长信与照片，制作成免费圣诞礼物赠送给恋人、家人或朋友；
+3. 在保留原作者署名与本许可协议的前提下，以相同的 CC BY-NC-SA 4.0 协议进行非商业二次分享。
+
+❌ 严禁行为（严格禁止任何形式的商业变现与倒卖）：
+1. 严禁将本项目源码、打包文件、部署链接、定制修改服务在闲鱼、淘宝、拼多多、小红书、
+   抖音、快手、微信朋友圈、付费社群或任何电商/内容平台进行有偿出售、收费代做或变相收费；
+2. 严禁用于商业广告、引流变现、付费解锁、商业活动展示或公司/机构营利项目；
+3. 严禁抹除、篡改本 LICENSE 与 README 中的开源许可及非商用声明，或伪装为本人原创作品牟利。
+
+如发现违规商用或倒卖行为，保留追究相关平台侵权下架及法律责任的权利。
+
+----------------------------------------------------------------------------------------
+Full Legal Code Summary — CC BY-NC-SA 4.0 International
+----------------------------------------------------------------------------------------
+
+You are free to:
+  * Share — copy and redistribute the material in any medium or format
+  * Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+  * Attribution — You must give appropriate credit, provide a link to the license,
+    and indicate if changes were made. You may do so in any reasonable manner,
+    but not in any way that suggests the licensor endorses you or your use.
+  * NonCommercial — You may not use the material for commercial purposes.
+  * ShareAlike — If you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license as the original.
+  * No additional restrictions — You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+Full legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Third-Party Dependencies Notice:
+- Three.js (MIT License)
+- MediaPipe Tasks Vision (Apache-2.0 License)
+- Draco 3D Geometry Compression (Apache-2.0 License)
+- Vite / TypeScript (MIT / Apache-2.0 Licenses)
